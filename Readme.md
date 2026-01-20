@@ -1,4 +1,4 @@
-# Sanjivani NGO - Spring Boot Project
+# AIDE AFRICA NGO - Spring Boot Project
 
 This repository contains the source code for the Sanjivani NGO project, a comprehensive web server application built using Spring Boot. ReactJs Frontend repo is also created for consuming this service. Do visit it.
 
@@ -22,7 +22,7 @@ This repository contains the source code for the Sanjivani NGO project, a compre
 ##### Clone the repository
 
 ```bash
-git clone https://github.com/bhaveshpatil07/The-Sanjivani-NGO-Server.git
+git clone https://github.com/dee-ritechpill/The-Aide-NGO-Server.git
 ```
 
 ##### Move to the desired folder
@@ -43,9 +43,9 @@ http://localhost:8080/api/v1/
 ---
 
 
-This project aims to provide a robust and secure platform for managing the operations of the Sanjivani NGO. Contributions are welcome!
+This project aims to provide a robust and secure platform for managing the operations of the AIDE AFRICA NGO. Contributions are welcome!
 
 
-### If you encounter any difficulty running it, feel free to contact on my email :smile:
+### If you encounter any difficulty running it, feel free to contact on my email :deerittechpill@gmail.com:
 
-### If you liked my work do give us a star :star::star::star: It Encourages us to do more :wink: :dizzy:
+### If you liked our work do give us a star :star::star::star: It Encourages us to do more :wink: :freshp:
